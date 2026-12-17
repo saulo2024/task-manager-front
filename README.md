@@ -2,10 +2,6 @@
 
 This is a professional task management system built to demonstrate advanced proficiency in React, Node.js integration, and Cloud Deployment.
 
-## 🚀 Live Demo
-**Frontend:** [Your Vercel Link Here]
-**Backend API:** [Your Koyeb Link Here]
-
 ## 🛠️ Key Features
 - **Secure Authentication**: Implemented JWT (JSON Web Tokens) with private routing and auto-logout on session expiration.
 - **Dynamic CRUD**: Real-time task creation, updates, and deletion integrated with a MongoDB database.
