@@ -10,7 +10,7 @@ This is a professional task management system built to demonstrate advanced prof
 
 ## 🧪 Tech Stack
 - **Frontend**: React (Vite), Lucide Icons, Axios, React Hot Toast.
-- **Backend**: Fastify (Node.js), Prisma ORM.
+- **Backend**: Express (Node.js), Mongoose.
 - **Database**: MongoDB Atlas.
 - **DevOps**: Vercel (Frontend CI/CD) and Koyeb (Backend Hosting).
 
